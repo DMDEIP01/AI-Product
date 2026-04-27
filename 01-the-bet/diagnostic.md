@@ -22,6 +22,8 @@ B2B and regulated, which slows generic competitors. But the named threat — cli
 
 **Named attacker (from partner challenge):**
 
+Top 3 clients internal IT team
+
 ---
 
 ### Data Advantage — 3/5
